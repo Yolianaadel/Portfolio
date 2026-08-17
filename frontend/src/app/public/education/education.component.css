@@ -1,0 +1,48 @@
+.timeline {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+  padding-left: 26px;
+  border-left: 2px solid var(--border);
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+}
+.timeline-dot {
+  position: absolute;
+  left: -32px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 10px var(--primary);
+}
+.timeline-card {
+  padding: 20px 24px;
+}
+.timeline-card h3 {
+  font-size: 17px;
+  margin: 10px 0 6px;
+}
+.institution {
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+.dates {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+.desc {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+.empty {
+  text-align: center;
+  color: var(--text-muted);
+}

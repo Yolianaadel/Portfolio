@@ -1,0 +1,46 @@
+.alt-bg {
+  background: var(--bg-light);
+}
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+.cat-card {
+  padding: 26px;
+}
+.cat-card h3 {
+  font-size: 17px;
+  margin-bottom: 20px;
+  color: var(--accent);
+  font-family: var(--mono);
+}
+.skill-row {
+  margin-bottom: 16px;
+}
+.skill-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.level {
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+.bar-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--bg);
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--accent-2));
+  border-radius: 999px;
+}
+.empty {
+  text-align: center;
+  color: var(--text-muted);
+}

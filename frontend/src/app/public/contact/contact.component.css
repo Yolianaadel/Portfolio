@@ -1,0 +1,10 @@
+.alt-bg {
+  background: var(--bg-light);
+}
+.contact-wrap {
+  max-width: 560px;
+  margin: 0 auto;
+}
+.contact-form {
+  padding: 34px;
+}
